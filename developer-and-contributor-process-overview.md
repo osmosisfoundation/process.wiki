@@ -21,7 +21,8 @@ Before a pull-request may be merged into master it *must* contain:
 * unit tests, or a well-justified reason that unit tests are not applicable for the proposed changes.
 * documentation through the language-specific guide (eg Roxygen2 in R, godoc in go, doxygen for cpp).
 * code written following the code quality and standards outlined below.
-# 2. Code quality and standards
+
+## Code quality and standards
 
 Every effort should be made to write code in modern and idiomatic styles. If a contributor is unsure about style they should request a code review or post to the discussion forum. This is somewhat subjective, and will be up to the project leads to help mentor and enforce. 
 
