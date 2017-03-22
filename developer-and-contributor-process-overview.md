@@ -55,3 +55,7 @@ Every pull request should be tagged with a label marking whether the change shou
 * major versions maximum one or two times a year.
 
 Every significant change is documented in a CHANGELOG file.
+
+## Continuous Integration
+
+* All projects should use [Circle-CI](https://circleci.com/) and [Appveyor](https://www.appveyor.com/) to test and vet all code. Pull requests should not be merged unless all tests pass on all CI platforms.
