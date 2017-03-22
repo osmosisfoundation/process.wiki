@@ -1,9 +1,9 @@
 Why?
 ====
 
-Process is extremely important for coordinating among multiple members. Though osmosis will start small, the goal is to minimize the [bus factor]() by properly organizing, documenting, and testing packages to keep knowledge in the code and allow other users/developers to quickly and confidently contribute.
+Process is extremely important for coordinating among multiple members. Though osmosis will start small, the goal is to minimize the [bus factor](https://en.wikipedia.org/wiki/Bus_factor) by properly organizing, documenting, and testing packages to keep knowledge in the code and allow other users/developers to quickly and confidently contribute.
 
-# 1. General Contributor Guidelines
+# General Contributor Guidelines
 
 Code on the master branch should always be runnable. The general git workflow for all projects is on the fork-and-branch model. That is, all work should be done on a separate fork, and for each new task, a separate branch should be created. 
 This keeps the process consistent between those with commit access. Details can be found [here](http://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/). The basics are as follows:
