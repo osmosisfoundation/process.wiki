@@ -3,7 +3,8 @@ Why?
 
 Process is extremely important for coordinating among multiple members. Though osmosis will start small, the goal is to minimize the [bus factor](https://en.wikipedia.org/wiki/Bus_factor) by properly organizing, documenting, and testing packages to keep knowledge in the code and allow other users/developers to quickly and confidently contribute.
 
-# General Contributor Guidelines
+
+## General Contributor Guidelines
 
 Code on the master branch should always be runnable. The general git workflow for all projects is on the fork-and-branch model. That is, all work should be done on a separate fork, and for each new task, a separate branch should be created. 
 This keeps the process consistent between those with commit access. Details can be found [here](http://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/). The basics are as follows:
@@ -35,3 +36,19 @@ For R code this involves:
     * **one exception is an explicit return should be used in all instances
 
 Additional language reference guidelines will be created over time.
+
+## Versioning
+
+All projects must follow [semantic versioning](semver.og) with the pattern `<major>.<minor>.<patch>`. The versions correspond to:
+* patch versions for bugfixes
+* minor versions for new features
+* major versions for any breaking changes. 
+
+When a breaking change occurs, every effort will be made to also introduce deprecation warnings in the previous minor version so that our users learn about the upcoming changes and migrate their code in advance.
+
+Every pull request should be tagged with a label marking whether the change should go in the next patch, minor, or a major version. Generally the release timelines should be approximately:
+* new patch versions every few weeks
+* minor versions every few months
+* major versions maximum one or two times a year.
+
+Every significant change is documented in a CHANGELOG file.
