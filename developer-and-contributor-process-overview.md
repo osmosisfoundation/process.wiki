@@ -34,7 +34,9 @@ For R code this involves:
 2) functions should handle vectorized inputs
 3) minimize loops for computationally bounded sections (eg fine to loop over names in a dataframe, not necessarily all rows)
 4) All code should follow the style guide outlined in [the tidyverse style guideline](http://style.tidyverse.org/)
-    * **one exception is an explicit return should be used in all instances
+    * **one exception is an explicit return should be used in all instances**
+5) Document with Roxygen2 tags
+6) Build package documentation with [pkgdown](https://github.com/hadley/pkgdown)
 
 Additional language reference guidelines will be created over time.
 
