@@ -1,6 +1,7 @@
 LICENSING
 ===================
 
+
 All software project initiated from the OSMOSIS foundation must adhere to a permissive free open-source software (FOSS) license. 
 The recommended licenses are:
 
@@ -12,3 +13,6 @@ When a contributor proposes changes to be integrated into a project, they must f
 
 Given an ongoing project in which OSMOSIS foundation sponsors additional efforts, the project is expected to have license that adheres to a standard FOSS license, as outlined in https://www.dwheeler.com/essays/floss-license-slide.html.
 All education material produced by OSMOSIS foundation will be licensed under MIT or Creative Commons 4 (https://creativecommons.org/licenses/by/4.0/). 
+
+
+For more information about business impact, see the [OSS licensing business perception report](https://writing.kemitchell.com/2017/03/29/OSS-Business-Perception-Report.html)
